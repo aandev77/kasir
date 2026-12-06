@@ -1,11 +1,10 @@
-
 <?php include 'sidebar.php'; ?>
 <?php $dataselect = mysqli_query($conn, "SELECT * FROM produk");
 $jsArray = "var nama_produk = new Array();";
 $jsArray1 = "var harga_jual = new Array();";
 $jsArray2 = "var harga_modal = new Array();";  
  ?>
-<!-- isinya -->
+
 <form method="post">
 <div class="row">
 
